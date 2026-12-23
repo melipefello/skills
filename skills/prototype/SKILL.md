@@ -21,7 +21,7 @@ Done when the line is written and N is set.
 
 Build all N variants yourself, in one pass: one agent holding the whole set keeps the theme consistent and the cost to one context. Rough means:
 
-- **Static screens with made-up data** at real density: realistic names, numbers and counts, held in the page itself.
+- **Static screens with the user's real data** at real density, held in the page itself. Use made-up data only when no real data exists.
 - **One page** with a switch between the variants. Use the project's existing front-end tooling when it has one: a throwaway page that follows its routing convention, inside the app's real header and navigation. Otherwise, one self-contained HTML file in `.scratch/<feature>/`. Name it so a casual reader can see it's a prototype, not production.
 - **One theme** for every variant: the project's look when it has one. Variants must be **structurally different**: different layout, different information hierarchy, different primary affordance, not just different colours. A shared `<Header>` is fine; a shared `<Layout>` defeats the point.
 
