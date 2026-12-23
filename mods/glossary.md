@@ -24,7 +24,7 @@ Upstream: mattpocock/skills:skills/engineering/domain-modeling (pin in manifest.
 
 ## Naming session
 - Original: no mode for a project with no glossary; upstream's docs page sends that case to `/grill-with-docs` with an explicit ask and reports 50+ questions.
-- Mine: invoked by name, the skill scans the texts the user reads, the user's messages in saved sessions, the docs and the code for clashes, asks one naming question per clash in rounds of five (two to four names, where each is used, a recommendation, the text changes that follow), lists single-name things for one confirmation, and closes with the text changes for the user to strike or pass on. A later run covers only To confirm entries and unsettled clashes.
+- Mine: invoked by name, the skill scans the texts the user reads, the user's messages in saved sessions, the docs and the code for clashes, asks one naming question per clash in rounds of three (two to four names, where each is used, a recommendation, the text changes that follow), lists single-name things for one confirmation, and closes with the text changes for the user to strike or pass on. A later run covers only To confirm entries and unsettled clashes.
 - Why: the first use is a project whose names already clash across screen, chat, docs and code; the user asked for options to compare, in the shape of a grill question, and decides text changes case by case.
 
 ## A naming question left out takes the recommended name
@@ -40,7 +40,7 @@ Upstream: mattpocock/skills:skills/engineering/domain-modeling (pin in manifest.
 ## Challenges fit the rounds; an avoided name gets a note
 - Original: a conflicting term is called out immediately, with a question.
 - Mine: in a session that asks in rounds, each challenge is a question of the next round and a thing with no term gets a naming question; an `_Avoid_` name used for the same thing gets only the one-line note.
-- Why: grill-me asks in rounds of five; the user chose a short note over a stop when they type an old name.
+- Why: grill-me asks in rounds of three; the user chose a short note over a stop when they type an old name.
 
 ## Entry format: code name, To confirm, coverage
 - Original: an entry is the term, a definition and `_Avoid_`; the agent picks the best word; only project-specific terms.
