@@ -22,6 +22,11 @@ Upstream: mattpocock/skills:skills/engineering/retro (pin in manifest.json)
 - Mine: step 2 reads the project's `docs/retro-ledger.md` (created from the template under Reference when missing); a candidate seen before says so in its first line, and an applied fix that came back names its commit. Step 7 appends one row per candidate with the user's decision and the commit, and fills the fate of earlier rows; skipped and unanswered rows stay open and come back.
 - Why: in 21 FGame retros the missing guardrail was proposed six times before it was built, a skipped dialog stall came back and cost a run five minutes, three just-skipped candidates were offered again, and one retro's findings vanished for want of an answer.
 
+## Retro the retro
+- Original: no word on whether an earlier fix worked.
+- Mine: step 2 also reads the global ledger, `~/.claude/docs/retro-ledger.md`; it counts in the session logs how often the problem of each `new` row came back, and writes the fate. A fix that did not hold comes first in the candidates: removed, or replaced with another kind.
+- Why: on 2026-12-23 every applied fix of 2026-11-11 in the global ledger but one still said `new`. Two had failed for weeks: a stop on large chats (the user sent 47 of 48 stopped messages again) and a rule line for the shell guard (about 100 refusals in 14 days). The idea is Matt Pocock's.
+
 ## A run is judged after the last fixes ran
 - Original: any session can be reviewed at any time.
 - Mine: when the scope is a ticket run and the newest retro's applied fixes have run in no ticket batch since their commit, the retro says so and stops.
