@@ -22,10 +22,10 @@ Upstream: mattpocock/skills:skills/productivity/grill-me and mattpocock/skills:s
 - Mine: removed.
 - Why: only Claude Code is used. Moves away from the tested original: Codex loses the skill's metadata.
 
-## Round size capped at five
+## Round size capped at three
 - Original: each round asks the whole frontier.
-- Mine: at most five frontier questions per round, the ones that unblock the most first.
-- Why: answer quality drops after five to eight questions in one go. The total number of questions stays open; only the round count grows.
+- Mine: at most three frontier questions per round, the ones that unblock the most first.
+- Why: answer quality drops with many questions in one go. The cap was five until 2026-12-23; the user's writing style allows three questions in a reply, and the two rules disagreed. The total number of questions stays open; only the round count grows.
 
 ## Questions an answer could make moot wait
 - Original: only a question whose answer depends on another open question waits for a later round.
