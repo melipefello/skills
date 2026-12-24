@@ -84,7 +84,7 @@ Upstream: mattpocock/skills:skills/engineering/to-tickets (pin in manifest.json)
 
 ## QA screenshots for the QA worker, numeric targets in its checklist
 - Original: a slice is "demoable or verifiable on its own"; nothing says where a check's screenshots or numbers go.
-- Mine: the project's `CLAUDE.md` names its build, test and capture commands and where captures go; a capture is for the QA worker to look at, and only one that shows a defect or a choice for the user is kept beside the report. A build ticket names no test; a numeric target goes in the QA checklist once the project's own tools have measured it against the shipped content. The project's own capture paths and rules live in its docs, not here.
+- Mine: the project's `AGENTS.md` names its build, test and capture commands and where captures go; a capture is for the QA worker to look at, and only one that shows a defect or a choice for the user is kept beside the report. A build ticket names no test; a numeric target goes in the QA checklist once the project's own tools have measured it against the shipped content. The project's own capture paths and rules live in its docs, not here.
 - Why: QA tickets 69, 75 and 92 committed 8 to 13 PNGs each that no prompt of Felipe's used after 10-14, and no capture showed the card text he found overflowing. Build ticket 55 carried a stale balance target ($6.76, ended Unfinished). The skill is shared, so that project's paths and tools moved to its docs.
 
 ## A Kind field in the template
@@ -141,3 +141,8 @@ Upstream: mattpocock/skills:skills/engineering/to-tickets (pin in manifest.json)
 - Original: the tickets' commit holds the tickets alone.
 - Mine: before the commit, add one Order of work row per batch (run NN to MM, evidence its reports, `/run-tickets NN-MM` in the build session, blocked by the row or playtest it waits for) and append the line `to-tickets NN to MM: from <source>` to `.scratch/<feature>/status.md`, by the layout in the run-tickets skill, and commit it with the tickets.
 - Why: roadmap R8: the status file records each step of the factory cycle, and a session-start banner reads it. Roadmap R12: `/hub` reads the order of work to say what is next, so each new batch enters it.
+
+## One ticket per batch on request
+- Original: every slice is its own ticket.
+- Mine: when the user asks for one ticket per batch or per stage, each batch is one stage ticket with a "Done when" list and no QA ticket.
+- Why: the user prefers fewer, larger tickets.
