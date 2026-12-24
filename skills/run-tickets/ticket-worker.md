@@ -10,9 +10,9 @@ any test failing from an earlier ticket, are the QA ticket's.
 
 ## Steps
 
-1. Read the ticket; the project's `CLAUDE.md` is already in your context. When it names a code map or
+1. Read the ticket; the project's `AGENTS.md` is already in your context. When it names a code map or
    index, look up the classes the ticket touches one class per call: through the map's
-   own lookup command when `CLAUDE.md` names one, by `grep -n` and a range of the map
+   own lookup command when `AGENTS.md` names one, by `grep -n` and a range of the map
    otherwise. Then read only the files you will change, one file per call. Plan in one
    paragraph and start writing. Done when you can name the files you will change.
 2. Implement. Code you hand to another program (an eval, a script action) goes in a file
@@ -22,8 +22,8 @@ any test failing from an earlier ticket, are the QA ticket's.
    `git log`. A helper agent (art, a batch of content) is a general-purpose agent with a
    self-contained prompt that names the files to read and the files to write. Done when
    the ticket's behaviour is in the working tree.
-3. Check. Run the quick check `CLAUDE.md` names, with the tool timeout set to the time
-   `CLAUDE.md` states for it, and read its last line; fix what it shows and run it once
+3. Check. Run the quick check `AGENTS.md` names, with the tool timeout set to the time
+   `AGENTS.md` states for it, and read its last line; fix what it shows and run it once
    more. A core test your change breaks: update it to assert what the ticket now asks for,
    and name the test and its old and new expectation under Decisions; a test that breaks
    for any other reason points at a fault in your change. Write no new test. Done when it
@@ -32,7 +32,7 @@ any test failing from an earlier ticket, are the QA ticket's.
 
 ## Long commands
 
-The project's `CLAUDE.md` names its build, test and capture commands and the doc for each.
+The project's `AGENTS.md` names its build, test and capture commands and the doc for each.
 Run one per Bash call, in the foreground, with the timeout its doc gives: a call over 5
 minutes makes the next turn re-send your whole context. After a timeout or a repeated
 result, read the logs its doc names, and change one thing before the next run.
