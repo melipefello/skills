@@ -19,7 +19,7 @@ Upstream: mattpocock/skills:skills/engineering/domain-modeling (pin in manifest.
 
 ## Every session loads the glossary
 - Original: skills read `GLOSSARY.md` when their own text says so; the file holds terms only.
-- Mine: creating the file also adds `@GLOSSARY.md` to the project's `CLAUDE.md`, and the file opens with a fixed How to use block: use the terms in every text the user reads, match the surrounding names in code, note an `_Avoid_` name once per conversation, put a missing name under To confirm and report it, change Language on the user's word only.
+- Mine: creating the file also adds `@GLOSSARY.md` to the project's `AGENTS.md`, and the file opens with a fixed How to use block: use the terms in every text the user reads, match the surrounding names in code, note an `_Avoid_` name once per conversation, put a missing name under To confirm and report it, change Language on the user's word only.
 - Why: the user wants conversation, build output and screen text on the same names; build agents never load this skill, and to-spec, to-tickets and pr had their glossary lines removed.
 
 ## Naming session

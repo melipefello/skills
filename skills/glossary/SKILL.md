@@ -11,7 +11,7 @@ The user picks every term: you find the names in use, recommend one, and write w
 
 ## File structure
 
-One `GLOSSARY.md` per project, at the repo root. Create it lazily: when the first term is resolved, and add the line `@GLOSSARY.md` to the project's `CLAUDE.md` so every session and sub-agent loads it.
+One `GLOSSARY.md` per project, at the repo root. Create it lazily: when the first term is resolved, and add the line `@GLOSSARY.md` to the project's `AGENTS.md` so every session and sub-agent loads it.
 
 ## Naming session
 
