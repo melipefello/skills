@@ -1,4 +1,6 @@
-// Install one skill from this folder into Claude Code, globally, with the skills CLI.
+// Install one skill from this folder for Claude Code and Codex, globally, with the skills CLI.
+// With both agents named, the CLI keeps the skill in ~/.agents/skills (the folder every harness shares)
+// and links it into ~/.claude/skills.
 //
 //   node scripts/install.mjs <skill> [--replace]
 //
@@ -22,7 +24,7 @@ const mine = join(SKILLS_DIR, skill);
 if (!existsSync(join(mine, "SKILL.md"))) die(`no skills/${skill}/SKILL.md`);
 
 if (args.replace) npxSkills(["remove", "-g", "-s", skill, "-y"]);
-npxSkills(["add", ROOT, "-g", "-a", "claude-code", "-s", skill, "-y"]);
+npxSkills(["add", ROOT, "-g", "-a", "claude-code", "-a", "codex", "-s", skill, "-y"]);
 
 const entry = readLock().skills?.[skill];
 if (!entry || entry.sourceType !== "local" || !samePath(entry.source, ROOT)) {

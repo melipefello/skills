@@ -9,7 +9,7 @@ Argument: one or more skill names, or `changed` for every skill `node scripts/dr
 
 ## Ground rules
 
-- **One user, one target.** These skills serve Felipe, on Windows 11, in Claude Code, installed with `npx skills`. Text that serves another platform, another agent or another person is dead weight: recommend its removal.
+- **One user, one target.** These skills serve Felipe, on Windows 11, in Claude Code and Codex, installed with `npx skills`. Text that serves another platform, any other agent or another person is dead weight: recommend its removal.
 - **Battle-tested original.** Each upstream skill works as written. The goal is the original plus the smallest delta that makes it the user's. A removal moves away from what was tested: say so each time you recommend one.
 - **Review before commit.** Show the diff and get a yes before every `git commit`. The yes also covers `git push` of FSkills and of any other repo changed in the same task. A yes given in advance counts: then show the diff in the reply that reports the commit.
 - **Commit subjects.** `fork <skill>`, `adapt <skill>` (any edit under `skills/<skill>/`, with its note), `update <skill> to <ref>`, `note <skill>` (a note change with no skill edit). Each commit stages one skill's folder, its note and `manifest.json`; the commit-msg hook enforces both.

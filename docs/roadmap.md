@@ -68,7 +68,7 @@ Retro findings live in `docs/retro-ledger.md`; an item lands here when it reshap
 **Status:** glossary in progress, 2026-11-12: built in the `fork glossary` and `adapt grill-me` commits of that day; waits for its first naming session and a retro. ADRs and Wayfinder stay dropped.
 - Dropped 2026-10-26: a glossary and ADRs (`grill-with-docs`, `domain-modeling`) waited until a retro showed an agent using the wrong term, since every worker would pay to read them. Wayfinder's job, planning work bigger than one spec, is already done by research tickets and design-phase batches.
 - Reopened 2026-11-12 by the user, not by a retro: in PlayableFactory one thing (who decides at a gate) had about 12 names across the screen, the user's chat words, the specs and the code, and at least 10 other things had two or more.
-- Settled in the 2026-11-12 grill: one `GLOSSARY.md` per project, loaded by every session through the project's `CLAUDE.md`, so build agents pay its reading cost on purpose (about 900 words for 30 terms). `/glossary` runs a naming session over the names a project already uses; `/grill-me` uses the terms and adds new ones at its end. The user picks every term, and text changes are decided per term. Code identifiers keep their names. to-spec, to-tickets and pr stay as they are.
+- Settled in the 2026-11-12 grill: one `GLOSSARY.md` per project, loaded by every session through the project's `AGENTS.md`, so build agents pay its reading cost on purpose (about 900 words for 30 terms). `/glossary` runs a naming session over the names a project already uses; `/grill-me` uses the terms and adds new ones at its end. The user picks every term, and text changes are decided per term. Code identifiers keep their names. to-spec, to-tickets and pr stay as they are.
 - Pin: ADRs were left out because the user wants vocabulary only for now. To add them, bring back the upstream ADR section and `ADR-FORMAT.md` through `/skill-forge glossary` (see "Decision records removed" in `mods/glossary.md`).
 - Watch at the first retro: the size of the glossary, and terms an agent added under To confirm that the user then renamed.
 
@@ -147,7 +147,7 @@ Its first job is the existing backlog (FGame: about 40 Open notes on 2026-10-26)
 
 **Status:** proposed, 2026-10-26 (R5).
 
-**Idea.** A batch pushes once its QA ticket passes and its QA-defect ticket is done, instead of waiting for the playtest; the playtest then only adds feedback notes. Changes run-tickets ("commits and never pushes") and FGame's `CLAUDE.md` push line together, so the two never disagree.
+**Idea.** A batch pushes once its QA ticket passes and its QA-defect ticket is done, instead of waiting for the playtest; the playtest then only adds feedback notes. Changes run-tickets ("commits and never pushes") and FGame's `AGENTS.md` push line together, so the two never disagree.
 
 ## R12. The hub
 
