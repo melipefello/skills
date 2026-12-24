@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Build rough throwaway variants of a screen on one page, so the user picks one by eye. Use when the user asks for prototypes or a mockup.
+description: Build rough throwaway variants of a screen on one page, so the user picks one by eye. Use before building a new screen or page of the user's own app, and when the user asks for prototypes or a mockup.
 ---
 
 # Prototype
@@ -39,7 +39,7 @@ Done when every variant renders and the switch cycles through all of them.
 
 ## 3. Open it for the user
 
-Open the page in the user's browser with PowerShell `Start-Process <file or URL>`, after starting the project's dev server when the page lives in the app. In chat, give one line per variant: its key and what sets it apart, then ask which one to build. The interesting feedback is usually **"I want the header from B with the sidebar from C"**, which is the actual design they want.
+Open the page in the user's browser with PowerShell `Start-Process <file or URL>`, after starting the project's dev server when the page lives in the app. Also send one picture of each variant to the chat (SendUserFile, when you have it): on the phone the page does not open. In chat, give one line per variant: its key and what sets it apart, then ask which one to build. The interesting feedback is usually **"I want the header from B with the sidebar from C"**, which is the actual design they want.
 
 Done when the browser shows the page and the user has the list.
 

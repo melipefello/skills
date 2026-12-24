@@ -9,7 +9,7 @@ Upstream: mattpocock/skills:skills/engineering/prototype (pin in manifest.json)
 
 ## Description names screens and mockups
 - Original: "Build a throwaway prototype to answer a design question", triggered by a state model or logic check, or exploring a UI.
-- Mine: rough throwaway variants of a screen on one page, picked by eye; triggered when the user asks for prototypes or a mockup.
+- Mine: rough throwaway variants of a screen on one page, picked by eye; triggered before a new screen or page of the user's own app, and when the user asks for prototypes or a mockup.
 - Why: follows from the screen branch only; "mockup" is the user's own word for it.
 
 ## The question includes how the user will use the screen
@@ -34,7 +34,7 @@ Upstream: mattpocock/skills:skills/engineering/prototype (pin in manifest.json)
 
 ## The skill opens the page
 - Original: surface the URL and the variant keys; the user flips through whenever they get to it.
-- Mine: opens the page with `Start-Process` (dev server first when in the app), then lists each variant in one line and asks which to build.
+- Mine: opens the page with `Start-Process` (dev server first when in the app), then lists each variant in one line and asks which to build. It also sends one picture of each variant to the chat, for the phone.
 - Why: the user gives feedback after seeing results ("It's hard for me to reply to text").
 
 ## Full build only for the pick
